@@ -15,5 +15,7 @@ Welcome to Dremio Setup Home
 ![image](https://github.com/user-attachments/assets/864940f8-9cd0-41f7-a721-f03a66ef3e44)
 
 **Postgresql Connect [if needed]:**
+![image](https://github.com/user-attachments/assets/a973dc7f-d9b4-4b17-b9e2-05c806b21b46)
+
 
 
