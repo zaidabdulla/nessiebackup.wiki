@@ -14,5 +14,6 @@ Welcome to Dremio Setup Home
 * Advance Option:
 ![image](https://github.com/user-attachments/assets/864940f8-9cd0-41f7-a721-f03a66ef3e44)
 
+**Postgresql Connect [if needed]:**
 
 
