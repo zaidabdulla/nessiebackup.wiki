@@ -19,3 +19,4 @@ Welcome to Dremio Setup Home
 
 
 
+https://project-nessie.zulipchat.com/#narrow/stream/371187-general/topic/.5BPARSER_SYNTAX_ERROR.5D.20Syntax.20error.20at.20or.20near.20'BRANCH'
