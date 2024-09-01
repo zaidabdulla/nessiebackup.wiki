@@ -17,6 +17,14 @@ Welcome to Dremio Setup Home
 **Postgresql Connect [if needed]:**
 ![image](https://github.com/user-attachments/assets/a973dc7f-d9b4-4b17-b9e2-05c806b21b46)
 
-
-
-https://project-nessie.zulipchat.com/#narrow/stream/371187-general/topic/.5BPARSER_SYNTAX_ERROR.5D.20Syntax.20error.20at.20or.20near.20'BRANCH'
+############################################################################################################################
+spark-sql \
+  --packages org.apache.iceberg:iceberg-spark-runtime-3.3_2.12:1.3.1,org.projectnessie.nessie-integrations:nessie-spark-extensions-3.3_2.12:0.59.0,software.amazon.awssdk:bundle:2.17.178,software.amazon.awssdk:url-connection-client:2.17.178 \
+  --conf spark.sql.extensions=org.apache.iceberg.spark.extensions.IcebergSparkSessionExtensions,org.projectnessie.spark.extensions.NessieSparkSessionExtensions \
+  --conf spark.sql.catalog.nessie=org.apache.iceberg.spark.SparkCatalog \
+  --conf spark.sql.catalog.nessie.warehouse=s3://EXAMPLE \
+  --conf spark.sql.catalog.nessie.catalog-impl=org.apache.iceberg.nessie.NessieCatalog \
+  --conf spark.sql.catalog.nessie.io-impl=org.apache.iceberg.io.ResolvingFileIO \
+  --conf spark.sql.catalog.nessie.uri=http://localhost:19120/api/v1 \
+  --conf spark.sql.catalog.nessie.ref=main \
+  --conf spark.sql.catalog.nessie.cache-enabled=false
